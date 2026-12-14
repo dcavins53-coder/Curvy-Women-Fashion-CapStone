@@ -109,7 +109,8 @@ filterButtons.forEach((button) => {
 // ==========================================
 // 3. AI CHATBOT & SYSTEM PROMPT GUARDRAILS
 // ==========================================
-const PROXY_URL = "https://your-proxy-app.onrender.com/api/chat"; // Replace with your deployed Render URL
+const PROXY_URL = "https://proxy-key2-1.onrender.com/api/chat";
+ // Replace with your deployed Render URL
 
 const SYSTEM_PROMPT = `
 You are the warm, knowledgeable store stylist for Curvy Women Wardrobe, a boutique specializing in proportion-tailored fashion for curvy women.

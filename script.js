@@ -185,7 +185,7 @@ async function sendMessage(messageText) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        systemPrompt: SYSTEM_PROMPT,
+        system: SYSTEM_PROMPT,
         message: trimmed
       })
     });

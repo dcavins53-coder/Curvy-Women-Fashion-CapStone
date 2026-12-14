@@ -109,7 +109,7 @@ filterButtons.forEach((button) => {
 // ==========================================
 // 3. AI CHATBOT & SYSTEM PROMPT GUARDRAILS
 // ==========================================
-const PROXY_URL = "https://proxy-key2-1.onrender.com/api/chat";
+const PROXY_URL = "https://proxy-key2-1.onrender.com/chat";
  // Replace with your deployed Render URL
 
 const SYSTEM_PROMPT = `
